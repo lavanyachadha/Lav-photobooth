@@ -369,6 +369,140 @@ footer{margin-top:80px;padding:0 22px 40px;max-width:1180px;margin-left:auto;mar
 .mail .bd{padding:26px 16px;display:grid;gap:14px;justify-items:center;text-align:center;background:var(--paper)}
 .mail img{height:240px;width:auto;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .mail .msg{font-size:12px;color:#777;min-height:16px}
+
+/* ===================== PHONE LAYOUT ===================== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.navwrap{padding-top:max(14px,env(safe-area-inset-top))}
+@media(max-width:640px){
+  .navwrap{padding:max(10px,env(safe-area-inset-top)) 10px 0}
+  .nav{padding:6px 6px 6px 14px;min-height:56px;gap:8px}
+  .logo{font-size:23px;min-height:44px}
+  .lavtag{font-size:10px;padding:5px 8px 5px 9px;margin-right:7px}
+  #navCta{white-space:nowrap;padding:0 16px;min-height:44px}
+  #restart{min-height:44px;padding:0 16px;white-space:nowrap}
+  main{padding:22px 16px 0}
+  .sec{margin-top:84px}
+  h1{overflow-wrap:break-word}
+  /* hero */
+  .hero{padding-top:6px}
+  .cta-row{margin-top:26px}
+  .cta-row .big{width:100%}
+  .pills{margin-top:22px;gap:8px}
+  .pill{font-size:13px;padding:7px 12px 7px 9px}
+  .hero .stage{margin-top:56px}
+  .band{margin-top:64px;padding:56px 20px 44px;border-radius:30px}
+  .band p{font-size:16px;margin:12px auto 22px}
+  .sec{margin-top:64px}
+  .hero .stage{margin-bottom:-30px}
+  footer{margin-top:44px}
+  /* home: compact cards and a one-row long-distance mockup */
+  .picks{gap:12px;margin-top:28px}
+  .pk{grid-template-columns:auto 1fr;column-gap:14px;row-gap:3px;padding:16px;align-items:center;border-radius:24px}
+  .pk .ill{grid-row:1/5;height:auto;align-items:center}
+  .pk .ill svg{height:96px}
+  .pk h3{font-size:27px;align-self:end}
+  .pk p{font-size:14px;align-self:start}
+  .pk .go{margin-top:2px;font-size:14px}
+  .pk .badge{right:12px;top:10px;font-size:17px;padding:0 11px}
+  .pk:hover{transform:none}
+  .steps3{gap:12px;margin-top:28px}
+  .s3{min-height:0;padding:16px 18px 18px;border-radius:24px}
+  .s3 .num{position:static;font-size:50px;line-height:.9;margin-bottom:2px}
+  .s3 .art{width:64px;height:64px;right:14px;top:12px}
+  .s3 h3{font-size:19px;margin-bottom:3px}
+  .s3 p{font-size:14px;max-width:none}
+  .duo{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:22px 10px;margin-top:28px;border-radius:28px;justify-items:stretch}
+  .duo .phone{width:100%;padding:4px;border-radius:20px;justify-self:stretch!important}
+  .duo .phone::before{top:8px;width:26px;height:6px;margin-left:-13px}
+  .duo .phone canvas{border-radius:16px}
+  .duo .ph-count{font-size:30px;top:22px}
+  .duo .ph-ui{left:8px;right:8px;bottom:8px}
+  .duo .ph-ui em{font-size:9px;padding:2px 7px}
+  .duo .ph-ui i{width:18px;height:18px;border-width:2px}
+  .duo .ph-ui i::after{inset:2px}
+  .duo .mid{padding:0}
+  #splitDemo{max-height:none;width:100%;height:auto}
+  .pts{gap:12px;margin-top:24px}
+  /* pick: compact horizontal cards so all three fit on one screen */
+  .opt .face{grid-template-columns:auto 1fr;grid-template-rows:auto auto;align-items:center;column-gap:16px;row-gap:4px;padding:16px 52px 16px 16px;border-radius:24px}
+  .opt .ill{grid-row:1/3;height:auto;align-items:center}
+  .opt .ill svg{height:92px}
+  .opt h3{font-size:27px;align-self:end}
+  .opt p{font-size:14px;align-self:start}
+  .opt .chk{right:14px;top:50%;margin-top:-15px}
+  .opt:hover .face{transform:none}
+  .pickfoot{margin-top:26px;gap:16px}
+  #friendRow{border-radius:24px;width:100%;justify-content:space-between}
+  #friendRow input{flex:1 1 120px;width:auto}
+  .pickfoot .berry,.pickfoot .dark{width:100%}
+  /* style */
+  .prev{padding:28px 14px 18px;border-radius:28px}
+  #styleStrip{max-height:340px}
+  .opts{padding:4px 18px}
+  .og{padding:20px 0}
+  .looks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .looks label{width:auto}
+  .looks canvas{width:100%;height:auto;aspect-ratio:92/76}
+  .stylefoot,.sfoot{flex-direction:column;align-items:stretch}
+  /* booth */
+  .bhead{margin-top:0}
+  .bhead .tag{display:none}
+  .bhead h2{font-size:28px;margin:0}
+  .who{margin-top:6px}
+  .who span{padding:5px 12px;font-size:13px}
+  .bgrid{margin-top:12px}
+  .vf{border-width:6px;border-radius:26px}
+  .hud{padding:5px 11px;font-size:12px}
+  #vfTag{left:10px;top:10px}.rec{right:10px;top:10px}
+  .chips{gap:6px;margin-top:14px;margin-bottom:2px}
+  .chips span{padding:8px 13px;font-size:13px}
+  .bgrid>div:first-child{display:flex;flex-direction:column}
+  .vfwrap{order:0}.controls{order:1;align-self:center}.chips{order:2}.progress{order:3;width:100%}.bnote{order:4}.tools{order:5}
+  .controls{position:sticky;bottom:max(10px,env(safe-area-inset-bottom));z-index:25;gap:26px;margin:16px auto 0;padding:10px 22px;width:max-content;max-width:100%;border-radius:999px;background:rgba(255,253,248,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 10px 30px rgba(70,45,25,.2)}
+  .circ{width:52px;height:52px}
+  .shutter{width:80px;height:80px}
+  .shutter::before{inset:7px}.shutter.busy::before{inset:26px}
+  .progress{margin-top:14px}
+  .stripcol{padding:30px 16px 18px;margin-top:6px}
+  .stripcol canvas.strip{max-height:420px}
+  /* share / done / invite / lobby */
+  .lobby>*,.two>*{min-width:0}
+  .seats{gap:10px}
+  .seat{width:auto;flex:1 1 0;min-width:0}
+  .code{font-size:clamp(28px,10vw,40px);letter-spacing:.12em}
+  .two{margin-top:18px;gap:22px}
+  .two .prev{padding:34px 14px 16px}
+  .two #shareStrip,.two #finalStrip,.two #inviteStrip{max-height:340px}
+  .panel{margin-top:22px}
+  .sect{padding:20px}
+  .sect h3{font-size:26px}
+  .sect .big,.sect .berry,.panel>div>.btn{width:100%}
+  .linkbox input{flex-basis:100%}
+  .linkbox .dark{width:100%}
+  .btn.sm{min-height:44px}
+}
+@media(min-width:381px){.ncs{display:none}}
+@media(max-width:380px){.ncl{display:none}.lavtag{margin-right:5px}.logo{font-size:21px}}
+/* very narrow phones: drop the progress stepper (each page already says "step x of 3") */
+@media(max-width:560px){.stepper{display:none!important}}
+/* landscape phones: camera on the left, controls on the right so the shutter is always on screen */
+@media(max-height:500px) and (orientation:landscape){
+  .navwrap{position:static;padding-top:8px}
+  .nav{min-height:48px}
+  main{padding-top:12px}
+  .bhead{display:none}
+  .bgrid{margin-top:4px}
+  .bgrid>div:first-child{display:grid;grid-template-columns:minmax(0,1fr) 250px;column-gap:22px;align-items:center;align-content:center}
+  .vfwrap{grid-column:1;grid-row:1/7;max-width:min(var(--vfmax,720px),calc((100svh - 40px)*1.25))}
+  .controls,.chips,.progress,.bnote,.tools{grid-column:2;max-width:none}
+  .controls{position:static;margin:0 0 10px;justify-content:center;gap:16px;padding:0}
+  .shutter{width:72px;height:72px}.circ{width:48px;height:48px}
+  .chips{margin:0 0 8px;justify-content:center}
+  .chips span{padding:6px 11px;font-size:12px}
+  .progress{margin:0 0 6px}
+  .bnote{margin:0;font-size:12px}
+}
 </style>
 </head>
 <body>
@@ -389,7 +523,7 @@ footer{margin-top:80px;padding:0 22px 40px;max-width:1180px;margin-left:auto;mar
       <button class="nl" data-go="how" type="button">How it works</button>
       <button class="nl" data-go="apart" type="button">Long distance</button>
       <button class="nl" data-go="faq" type="button">FAQ</button>
-      <button class="dark sm" id="navCta" type="button">Step into the booth</button>
+      <button class="dark sm" id="navCta" type="button"><span class="ncl">Step into the booth</span><span class="ncs">Start</span></button>
     </nav>
     <ol class="stepper" id="stepper" hidden aria-label="Progress">
       <li id="st1"><b>1</b><span>Booth</span></li><i></i>
@@ -710,7 +844,7 @@ footer{margin-top:80px;padding:0 22px 40px;max-width:1180px;margin-left:auto;mar
             <div class="bd"><img id="mailImg" alt="Your photo strip"><button class="dark" id="dl" type="button" hidden>Download strip (PNG)</button><span class="msg" id="dlMsg" aria-live="polite"></span></div>
             <div class="hd" style="border-top:1px solid rgba(36,28,23,.1);border-bottom:0;font-size:13px;color:#777">made with &hearts; by Lavanya Chadha</div>
           </div>
-          <p class="muted" style="margin:0">Prototype: no email was actually sent. This is what would arrive.</p>
+          <p class="muted" style="margin:0" id="sentNote">Prototype: no email was actually sent. This is what would arrive.</p>
         </div>
         <div><button class="btn" id="again" type="button">Make another strip</button></div>
       </div>
@@ -723,9 +857,10 @@ footer{margin-top:80px;padding:0 22px 40px;max-width:1180px;margin-left:auto;mar
 <footer>
   <div class="logo" style="cursor:default"><span class="lavtag">LAV <span aria-hidden="true">&hearts;</span></span>photo<em>booth</em></div>
   <div class="hand" style="font-size:24px;color:var(--ink)">made with <span style="color:var(--berry)">&hearts;</span> by Lavanya Chadha</div>
-  <div>Prototype build. Your photos stay in your browser.</div>
+  <div>Prototype build. Photos are only used to make and email your strip.</div>
 </footer>
 
+<script src="config.js"></script>
 <script>
 (function(){
 'use strict';
@@ -1098,7 +1233,7 @@ function ui(){
   if(!S.busy)$('#vfTag').textContent=p2(Math.min(count+1,S.n))+' / '+p2(S.n);
   $('#boothNote').textContent=S.busy?'Hold still, look at the lens!':(S.stream?'Centre yourself, then press the big button. We’ll count you in.':'No camera yet: the button takes demo frames.');
 }
-async function enterBooth(){show('booth');S.busy=false;draw($('#liveStrip'),S.me,S.fr);ui();await startCam()}
+async function enterBooth(){count('start');show('booth');S.busy=false;draw($('#liveStrip'),S.me,S.fr);ui();await startCam()}
 /* ---------- invite link: same-browser prototype of the shared booth ---------- */
 var LS=(function(){try{var k='__pb';localStorage.setItem(k,'1');localStorage.removeItem(k);return localStorage}catch(e){return null}})();
 function f2d(c){return c.toDataURL('image/jpeg',.85)}
@@ -1188,7 +1323,7 @@ function goShare(){
   draw($('#shareStrip'),S.me,S.fr);replay($('#shareStrip'),'printing');
 }
 function goDone(){
-  show('done');draw($('#finalStrip'),S.me,S.fr);replay($('#finalStrip'),'printing');
+  count('finish');show('done');draw($('#finalStrip'),S.me,S.fr);replay($('#finalStrip'),'printing');
   var apart=S.mode==='apart';
   $('#doneTitle').innerHTML=apart?'Two places, <em>one strip.</em>':'Your strip <em>is ready.</em>';
   $('#em2wrap').hidden=!apart;$('#em2l').textContent=fname()+'’s email (optional)';
@@ -1293,17 +1428,57 @@ $('#copy').addEventListener('click',async function(){
   try{await navigator.clipboard.writeText(S.link);m.textContent='Link copied.'}
   catch(e){$('#linkOut').select();m.textContent='Select the link above and copy it.'}
 });
+var EMAIL_URL=String(window.LAV_EMAIL_URL||'').trim();
+/* ---------- anonymous visit counter (no cookies, no personal data) ---------- */
+var COUNT_ON=(function(){
+  try{
+    if(/[?&#]nocount\b/.test(location.href))localStorage.setItem('lav-nocount','1');
+    if(localStorage.getItem('lav-nocount'))return false;
+  }catch(e){}
+  var h=location.hostname;
+  return !!EMAIL_URL&&!INARTIFACT&&location.protocol!=='file:'&&h!=='localhost'&&h!=='127.0.0.1'&&window.LAV_COUNT_VISITS!==false;
+})();
+function count(ev){
+  if(!COUNT_ON||!navigator.sendBeacon)return;
+  try{
+    var body={event:ev};
+    if(ev==='visit'){
+      if(sessionStorage.getItem('lav-v'))return;sessionStorage.setItem('lav-v','1');
+      body.isNew=!localStorage.getItem('lav-seen');localStorage.setItem('lav-seen','1');
+    }
+    navigator.sendBeacon(EMAIL_URL,JSON.stringify(body));
+  }catch(e){}
+}
+function realEmail(){return !!EMAIL_URL&&!INARTIFACT}
 $('#mailForm').addEventListener('submit',async function(e){
   e.preventDefault();
   var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/,a=$('#em1').value.trim(),b=$('#em2').value.trim();
   if(!re.test(a)){$('#mailErr').textContent='Enter a valid email so we know where to send it.';$('#em1').focus();return}
-  if(S.mode==='apart'&&b&&!re.test(b)){$('#mailErr').textContent='That second email doesn’t look right.';$('#em2').focus();return}
-  $('#mailErr').textContent='';$('#sendBtn').disabled=true;$('#sendBtn').textContent='Sending…';
-  await sleep(1100);
+  if(S.mode==='apart'&&b&&!re.test(b)){$('#mailErr').textContent='That second email doesn\u2019t look right.';$('#em2').focus();return}
+  $('#mailErr').textContent='';$('#sendBtn').disabled=true;$('#sendBtn').textContent='Sending\u2026';
+  var real=realEmail();
+  if(real){
+    try{
+      var r=await fetch(EMAIL_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({
+        to:b&&S.mode==='apart'?[a,b]:[a],image:$('#finalStrip').toDataURL('image/jpeg',.92),
+        caption:S.cap||'',friend:S.mode==='apart'?fname():'',mode:S.mode,kind:S.kind,frames:S.n,paper:S.paper,look:S.look})});
+      var j=await r.json();
+      if(!j||!j.ok){var m=new Error('send failed');m.userMsg=j&&j.error;throw m}
+    }catch(err){
+      $('#mailErr').textContent=(err&&err.userMsg)||'We couldn\u2019t send that just now. Check your connection and try again.';
+      $('#sendBtn').disabled=false;$('#sendBtn').textContent='Email me the strip';return;
+    }
+  }else{await sleep(1100)}
   $('#mailImg').src=$('#finalStrip').toDataURL('image/jpeg',.9);
-  $('#mailHd').textContent='To: '+a+(b?', '+b:'');
+  $('#mailHd').textContent='To: '+a+(b&&S.mode==='apart'?', '+b:'');
   $('#mailPanel').hidden=true;$('#sent').hidden=false;$('#dlMsg').textContent='';
-  initDownload();
+  if(real){
+    $('#dl').hidden=true;
+    $('#sentNote').textContent='Sent to '+a+(b&&S.mode==='apart'?' and '+b:'')+'. It can take a minute. If you can\u2019t see it, check your spam folder. The strip is attached to the email, ready to save.';
+  }else{
+    $('#sentNote').textContent='Prototype: no email was actually sent. This is what would arrive.';
+    initDownload();
+  }
 });
 var dlApi;
 async function initDownload(){
@@ -1333,6 +1508,7 @@ $('#invGo').addEventListener('click',function(){
 $('#invHome').addEventListener('click',resetAll);
 show('home');drawLookThumbs();drawShowcase();applyBooth('together');
 initJoin();
+count('visit');
 introCurtain();
 if(document.fonts&&document.fonts.load){
   Promise.all([document.fonts.load('700 40px "DM Sans"'),document.fonts.load('italic 400 40px "Instrument Serif"'),document.fonts.load('700 40px Caveat','Aa')]).then(redraw).catch(function(){});
