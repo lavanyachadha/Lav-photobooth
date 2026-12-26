@@ -370,6 +370,55 @@ footer{margin-top:80px;padding:0 22px 40px;max-width:1180px;margin-left:auto;mar
 .mail img{height:240px;width:auto;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .mail .msg{font-size:12px;color:#777;min-height:16px}
 
+
+/* ===== My strips (saved on this device) ===== */
+.mhead{max-width:640px}
+.mtools{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:26px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px;margin-top:38px}
+.mem{display:grid;gap:12px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:0 2px 10px rgba(70,45,25,.06);align-content:start}
+.mthumb{position:relative;display:block;width:100%;aspect-ratio:4/5;border:0;padding:0;border-radius:18px;overflow:hidden;background:var(--sage);cursor:pointer}
+.mthumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.mthumb:focus-visible,.mact button:focus-visible{outline:2.5px solid var(--berry);outline-offset:2px}
+.mbadge{position:absolute;right:8px;top:8px;font:700 11px/1 var(--sans);background:rgba(255,253,248,.95);padding:5px 9px;border-radius:99px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.mmeta{display:grid;gap:2px;padding:0 4px;min-width:0}
+.mmeta b{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mmeta span{font-size:13px;color:var(--mute)}
+.mact{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.mact button,.vwdel .btn{min-height:44px;padding:0 14px;border-radius:99px;border:1px solid var(--line2);background:var(--card);font-weight:600;font-size:13px;cursor:pointer}
+.mact button.danger,.vwdel .btn.danger{color:#b5283d;border-color:#efb9c2;background:#fff5f6}
+.mact .ask{flex:1 1 100%;font-size:13px;font-weight:600;margin:0}
+.mempty{padding:28px;display:grid;gap:14px;margin-top:38px;max-width:520px}
+.mempty h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.msave{margin:34px 0 0;max-width:62ch;font-size:14px}
+.keeprow{display:grid;gap:4px;padding-top:6px;border-top:1px solid var(--line)}
+.keeprow .switch{margin-top:6px}
+.viewer{position:fixed;inset:0;z-index:80;background:rgba(36,28,23,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:grid;place-items:center;padding:20px;overflow:auto}
+.viewer[hidden]{display:none}
+.vwbox{position:relative;display:grid;grid-template-columns:auto minmax(0,300px);gap:30px;max-width:min(880px,100%);background:var(--paper);border-radius:30px;padding:28px;align-items:start;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.vwbox img{display:block;max-height:calc(100vh - 130px);max-height:calc(100svh - 130px);max-width:100%;width:auto;height:auto;border-radius:6px;background:#fff;box-shadow:0 12px 30px rgba(70,45,25,.25);-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto}
+.vwside{display:grid;gap:14px;align-content:start;padding-top:36px}
+.vwside h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;overflow-wrap:anywhere}
+.vwhint{margin:0;font-size:13px;color:var(--mute)}
+.vwx{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:var(--card);font-size:26px;line-height:1;cursor:pointer;z-index:2}
+.vwdel{display:grid;gap:10px;margin-top:6px}
+.vwdel #vwAsk .btn{margin-right:8px}
+.toast{position:fixed;left:50%;bottom:max(22px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:95;background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;font-size:14px;font-weight:600;max-width:92vw;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast[hidden]{display:none}
+.nl .cnt{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;margin-left:6px;border-radius:99px;background:var(--blush);color:#b5283d;font-size:12px;font-weight:700}
+@media(max-width:640px){
+  .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+  .mem{padding:8px;gap:8px;border-radius:22px}
+  .mthumb{border-radius:15px}
+  .mact button{flex:1 1 auto;padding:0 8px;font-size:12px}
+  .mtools .berry{width:100%}
+  .viewer{padding:0;align-items:stretch}
+  .vwbox{grid-template-columns:1fr;gap:16px;border-radius:0;min-height:100%;padding:60px 16px 24px;justify-items:center;align-content:start}
+  .vwbox img{max-height:62svh;max-height:62vh}
+  .vwside{padding-top:0;width:100%}
+  .vwside .dark{width:100%}
+  .vwx{right:12px;top:max(12px,env(safe-area-inset-top))}
+}
+
 /* ===================== PHONE LAYOUT ===================== */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -523,6 +572,7 @@ button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:mani
       <button class="nl" data-go="how" type="button">How it works</button>
       <button class="nl" data-go="apart" type="button">Long distance</button>
       <button class="nl" data-go="faq" type="button">FAQ</button>
+      <button class="nl" id="navMem" type="button" hidden>My strips<span class="cnt" id="navMemN"></span></button>
       <button class="dark sm" id="navCta" type="button"><span class="ncl">Step into the booth</span><span class="ncs">Start</span></button>
     </nav>
     <ol class="stepper" id="stepper" hidden aria-label="Progress">
@@ -547,6 +597,7 @@ button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:mani
         <button class="berry big" id="heroCta" type="button">Step into the booth
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
         <button class="link" type="button" data-go="how">How does it work?</button>
+        <button class="link" id="heroMem" type="button" hidden>My strips (<span id="heroMemN">0</span>)</button>
       </div>
       <div class="pills">
         <span class="pill"><svg viewBox="0 0 20 20" fill="none" stroke="#e8455a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5l4 4 8-9"/></svg>Free to use</span>
@@ -826,6 +877,11 @@ button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:mani
             <form class="seg" role="radiogroup" aria-label="Caption style" onsubmit="return false"><label><input type="radio" name="cfont2" value="hand"><span>Hand</span></label><label><input type="radio" name="cfont2" value="serif"><span>Serif</span></label><label><input type="radio" name="cfont2" value="sans"><span>Sans</span></label></form>
             <label class="switch"><input type="checkbox" id="date2"><i></i>Add today's date</label>
           </div>
+          <div class="keeprow" id="keepRow" hidden>
+            <label class="switch"><input type="checkbox" id="keep" checked><i></i>Keep a copy in My strips</label>
+            <p class="muted" id="keepMsg" aria-live="polite" style="margin:0">Saved on this device only.</p>
+            <button class="link" id="goMem" type="button" style="justify-self:start;padding-left:0">See My strips</button>
+          </div>
         </div>
         <div class="sect card" id="mailPanel">
           <h3>Send it to</h3>
@@ -852,14 +908,61 @@ button,label,summary,a{-webkit-tap-highlight-color:transparent;touch-action:mani
   </div>
 </section>
 
+<!-- ============ MY STRIPS ============ -->
+<section id="s-memories" hidden>
+  <div class="mhead">
+    <p class="tag">your keepsakes</p>
+    <h2 style="margin-top:8px">My <em>strips.</em></h2>
+    <p class="lede" id="memLede">Every strip you make is kept here on this device, so you can look back, download it again, or delete it.</p>
+    <div class="mtools">
+      <button class="berry" id="memNew" type="button">Make a new strip</button>
+      <span id="memAllWrap" hidden>
+        <button class="link" id="memAll" type="button">Delete all</button>
+      </span>
+    </div>
+  </div>
+  <div class="mgrid" id="memGrid"></div>
+  <div class="mempty card" id="memEmpty" hidden>
+    <h3>Nothing here yet.</h3>
+    <p class="muted" style="margin:0">Make a strip and it will show up here, ready to look back on.</p>
+    <div><button class="berry" id="memEmptyGo" type="button">Step into the booth</button></div>
+  </div>
+  <div class="mempty card" id="memOff" hidden>
+    <h3>Saving isn&rsquo;t available here.</h3>
+    <p class="muted" style="margin:0">This browser doesn&rsquo;t allow saving (private browsing does this). Your strips can still be emailed to you.</p>
+  </div>
+  <p class="muted msave">Strips are saved on <b>this device and this browser only</b>. They are never uploaded. If you clear your browser data, or (on iPhone) don&rsquo;t visit for about a week, saved strips can disappear, so email the ones you love.</p>
+</section>
+
 </main>
 
 <footer>
   <div class="logo" style="cursor:default"><span class="lavtag">LAV <span aria-hidden="true">&hearts;</span></span>photo<em>booth</em></div>
   <div class="hand" style="font-size:24px;color:var(--ink)">made with <span style="color:var(--berry)">&hearts;</span> by Lavanya Chadha</div>
-  <div>Prototype build. Photos are only used to make and email your strip.</div>
+  <div>Prototype build. Photos are only used to make and email your strip, and any copy you keep stays on your device. <button class="link" id="footMem" type="button" hidden>My strips</button></div>
 </footer>
 
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="vwTitle">
+  <div class="vwbox">
+    <button class="vwx" id="vwClose" type="button" aria-label="Close">&times;</button>
+    <img id="vwImg" alt="Your saved photo strip">
+    <div class="vwside">
+      <h3 id="vwTitle">Your strip</h3>
+      <p class="muted" id="vwMeta" style="margin:0"></p>
+      <button class="dark big" id="vwDl" type="button">Download PNG</button>
+      <p class="vwhint" id="vwHint" aria-live="polite">Download not starting? Press and hold the picture and choose <b>Save image</b>.</p>
+      <div class="vwdel">
+        <button class="btn" id="vwDel" type="button">Delete this strip</button>
+        <div id="vwAsk" hidden>
+          <p style="margin:0 0 10px;font-weight:600">Delete this strip for good?</p>
+          <button class="btn danger" id="vwYes" type="button">Yes, delete</button>
+          <button class="btn" id="vwNo" type="button">Keep it</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <script src="config.js"></script>
 <script>
 (function(){
@@ -908,7 +1011,7 @@ async function introCurtain(){
   await raw(reduce?350:1150);
   c.classList.remove('moving');CT.busy=false;
 }
-var SCREENS=['home','pick','style','invite','lobby','booth','share','done'];
+var SCREENS=['home','pick','style','invite','lobby','booth','share','done','memories'];
 function show(id){
   SCREENS.forEach(function(s){var e=$('#s-'+s);e.hidden=(s!==id);if(s===id){e.classList.remove('screen');void e.offsetWidth;e.classList.add('screen')}});
   var step={pick:1,style:2,lobby:3,booth:3}[id]||0;
@@ -1323,7 +1426,7 @@ function goShare(){
   draw($('#shareStrip'),S.me,S.fr);replay($('#shareStrip'),'printing');
 }
 function goDone(){
-  count('finish');show('done');draw($('#finalStrip'),S.me,S.fr);replay($('#finalStrip'),'printing');
+  count('finish');show('done');draw($('#finalStrip'),S.me,S.fr);replay($('#finalStrip'),'printing');memNewSession();
   var apart=S.mode==='apart';
   $('#doneTitle').innerHTML=apart?'Two places, <em>one strip.</em>':'Your strip <em>is ready.</em>';
   $('#em2wrap').hidden=!apart;$('#em2l').textContent=fname()+'’s email (optional)';
@@ -1371,7 +1474,7 @@ function syncEditor(){
   var r=document.querySelector('input[name=cfont2]:checked');if(r)S.cfont=r.value;
   $('#cap').value=S.cap;$('#date').checked=S.date;
   var h=document.querySelector('#styleForm input[name=cfont][value='+S.cfont+']');if(h)h.checked=true;
-  ensureFont(S.cfont,function(){draw($('#finalStrip'),S.me,S.fr)});
+  ensureFont(S.cfont,function(){draw($('#finalStrip'),S.me,S.fr);memSchedule()});
 }
 $('#cap2').addEventListener('input',syncEditor);
 $('#date2').addEventListener('change',syncEditor);
@@ -1473,13 +1576,264 @@ $('#mailForm').addEventListener('submit',async function(e){
   $('#mailHd').textContent='To: '+a+(b&&S.mode==='apart'?', '+b:'');
   $('#mailPanel').hidden=true;$('#sent').hidden=false;$('#dlMsg').textContent='';
   if(real){
+    S.memEmailed=true;memSchedule(150);
     $('#dl').hidden=true;
     $('#sentNote').textContent='Sent to '+a+(b&&S.mode==='apart'?' and '+b:'')+'. It can take a minute. If you can\u2019t see it, check your spam folder. The strip is attached to the email, ready to save.';
   }else{
-    $('#sentNote').textContent='Prototype: no email was actually sent. This is what would arrive.';
+    $('#sentNote').textContent='Prototype: no email was actually sent, because the email sender is not connected yet. (Site owner: paste your sender address into config.js. See EMAIL-SETUP.md.)';
     initDownload();
   }
 });
+/* ====================== SAVING FILES (works on phones, desktops and in-app browsers) ====================== */
+function toBlob(canvas,type,q){
+  return new Promise(function(res){
+    function viaUrl(){
+      try{
+        var p=canvas.toDataURL(type,q).split(','),bin=atob(p[1]),n=bin.length,a=new Uint8Array(n);
+        while(n--)a[n]=bin.charCodeAt(n);
+        res(new Blob([a],{type:type}));
+      }catch(e){res(null)}
+    }
+    try{canvas.toBlob(function(b){if(b)res(b);else viaUrl()},type,q)}catch(e){viaUrl()}
+  });
+}
+function isIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+function isInApp(){return /FBAN|FBAV|FB_IAB|Instagram|Snapchat|MicroMessenger|Line\/|TikTok|musical_ly|Twitter|LinkedInApp|Pinterest|; wv\)/i.test(navigator.userAgent)}
+/* Returns 'shared' | 'download' | 'manual' | 'cancelled'. 'manual' means the person must press and hold the picture. */
+async function saveFile(blob,name){
+  var file=null;try{file=new File([blob],name,{type:blob.type||'image/png'})}catch(e){}
+  var phone=isIOS()||/Android|Mobi/i.test(navigator.userAgent);
+  if(phone&&file&&navigator.share&&navigator.canShare){
+    var ok=false;try{ok=navigator.canShare({files:[file]})}catch(e){}
+    if(ok){
+      try{await navigator.share({files:[file],title:'LAV photobooth strip'});return 'shared'}
+      catch(e){if(e&&e.name==='AbortError')return 'cancelled'}
+    }
+  }
+  if(isInApp()||!('download' in document.createElement('a')))return 'manual';
+  try{
+    var u=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=u;a.download=name;a.rel='noopener';a.style.display='none';
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){a.remove();URL.revokeObjectURL(u)},60000);
+    return 'download';
+  }catch(e){return 'manual'}
+}
+function saveNote(r){
+  if(r==='shared')return 'Choose \u201cSave Image\u201d to keep it in your photos.';
+  if(r==='download')return isIOS()?'Saved to your Files app, in the Downloads folder. To put it in Photos: open it, tap Share, then Save Image.':'Download started. Nothing happened? Press and hold the picture and choose Save image.';
+  if(r==='manual')return 'Press and hold the picture and choose Save image. (Opened from Instagram or WhatsApp? Open this page in Chrome or Safari for a normal download.)';
+  return '';
+}
+function toast(msg){
+  var t=$('#toast');t.textContent=msg;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(function(){t.hidden=true},3800);
+}
+
+/* ====================== MY STRIPS (kept on this device only) ====================== */
+var Vault=(function(){
+  var dbp=null;
+  function open(){
+    if(dbp)return dbp;
+    dbp=new Promise(function(res,rej){
+      try{
+        if(!window.indexedDB){rej(new Error('nodb'));return}
+        var r=indexedDB.open('lav-photobooth',1);
+        r.onupgradeneeded=function(){var d=r.result;d.createObjectStore('meta',{keyPath:'id'});d.createObjectStore('blobs')};
+        r.onsuccess=function(){res(r.result)};
+        r.onerror=function(){rej(r.error||new Error('open failed'))};
+        r.onblocked=function(){rej(new Error('blocked'))};
+      }catch(e){rej(e)}
+    });
+    dbp.catch(function(){dbp=null});
+    return dbp;
+  }
+  function run(stores,mode,fn){
+    return open().then(function(db){
+      return new Promise(function(res,rej){
+        var t=db.transaction(stores,mode),out;
+        try{out=fn(t)}catch(e){rej(e);return}
+        t.oncomplete=function(){res(out&&('result' in out)?out.result:undefined)};
+        t.onabort=t.onerror=function(){rej(t.error||new Error('tx failed'))};
+      });
+    });
+  }
+  return{
+    put:function(meta,blob){return run(['meta','blobs'],'readwrite',function(t){t.objectStore('meta').put(meta);t.objectStore('blobs').put(blob,meta.id)})},
+    list:function(){return run(['meta'],'readonly',function(t){return t.objectStore('meta').getAll()}).then(function(a){return(a||[]).sort(function(x,y){return y.created-x.created})})},
+    blob:function(id){return run(['blobs'],'readonly',function(t){return t.objectStore('blobs').get(id)})},
+    del:function(id){return run(['meta','blobs'],'readwrite',function(t){t.objectStore('meta').delete(id);t.objectStore('blobs').delete(id)})},
+    clear:function(){return run(['meta','blobs'],'readwrite',function(t){t.objectStore('meta').clear();t.objectStore('blobs').clear()})}
+  };
+})();
+var MEM={ok:true,count:0,list:[]};
+function keepPref(){try{return !LS||LS.getItem('lav-keep')!=='0'}catch(e){return true}}
+function thumbOf(cv){
+  var w=240,h=Math.max(1,Math.round(cv.height*w/cv.width)),c=mk(w,h),x=c.getContext('2d');
+  x.imageSmoothingQuality='high';x.drawImage(cv,0,0,w,h);return c.toDataURL('image/jpeg',.82);
+}
+function memKind(m){return m.mode==='apart'?(m.kind==='live'?'Apart, live':'Apart, by link'):'Together'}
+function memDate(m){try{return new Date(m.created).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'})}catch(e){return ''}}
+function updateMemLinks(){
+  var has=MEM.ok&&MEM.count>0;
+  $('#navMem').hidden=!has;$('#navMemN').textContent=MEM.count;
+  $('#heroMem').hidden=!has;$('#heroMemN').textContent=MEM.count;
+  $('#footMem').hidden=!MEM.ok;
+  $('#keepRow').hidden=!MEM.ok;
+}
+function refreshMemCount(){
+  return Vault.list().then(function(l){MEM.ok=true;MEM.list=l;MEM.count=l.length;updateMemLinks()})
+    .catch(function(){MEM.ok=false;MEM.count=0;updateMemLinks()});
+}
+function memStatus(t){$('#keepMsg').textContent=t}
+var memSaveT=null,memBusy=false,memAgain=false;
+function memSchedule(ms){clearTimeout(memSaveT);memSaveT=setTimeout(memSave,ms==null?700:ms)}
+async function memSave(){
+  if(!S.memId||!MEM.ok||!keepPref()||$('#s-done').hidden)return;
+  if(memBusy){memAgain=true;return}
+  memBusy=true;
+  try{
+    var cv=$('#finalStrip'),blob=await toBlob(cv,'image/jpeg',.9);
+    if(!blob)throw new Error('blob');
+    await Vault.put({id:S.memId,created:S.memCreated,mode:S.mode,kind:S.mode==='apart'?S.kind:'',n:S.n,cap:S.cap||'',paper:S.paper,emailed:!!S.memEmailed,thumb:thumbOf(cv),w:cv.width,h:cv.height},blob);
+    memStatus('Saved on this device only.');
+    if(navigator.storage&&navigator.storage.persist){navigator.storage.persist().catch(function(){})}
+  }catch(e){
+    var q=e&&/quota/i.test(String(e.name)+String(e.message));
+    if(q)memStatus('Your device is full, so this strip could not be saved.');
+    else{MEM.ok=false;memStatus('')}
+  }
+  memBusy=false;
+  await refreshMemCount();
+  if(memAgain){memAgain=false;memSave()}
+}
+function memNewSession(){
+  S.memId='m'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);S.memCreated=Date.now();S.memEmailed=false;
+  $('#keep').checked=keepPref();memStatus(keepPref()?'Saved on this device only.':'Not saved. It will only exist in your email.');
+  memSchedule(300);
+}
+$('#keep').addEventListener('change',function(){
+  try{LS&&LS.setItem('lav-keep',this.checked?'1':'0')}catch(e){}
+  if(this.checked){memStatus('Saving\u2026');memSave()}
+  else if(S.memId){Vault.del(S.memId).then(refreshMemCount);memStatus('Not saved. It will only exist in your email.')}
+});
+
+/* ---- gallery ---- */
+function mkBtn(label,act,cls){var b=document.createElement('button');b.type='button';b.textContent=label;b.dataset.act=act;if(cls)b.className=cls;return b}
+function memCard(m){
+  var a=document.createElement('article');a.className='mem';a.dataset.id=m.id;
+  var b=document.createElement('button');b.type='button';b.className='mthumb';b.dataset.act='view';b.setAttribute('aria-label','Open this strip');
+  var im=new Image();im.src=m.thumb;im.alt='';im.decoding='async';b.appendChild(im);
+  if(m.emailed){var e=document.createElement('span');e.className='mbadge';e.textContent='emailed';b.appendChild(e)}
+  var meta=document.createElement('div');meta.className='mmeta';
+  var t=document.createElement('b');t.textContent=m.cap||'No caption';
+  var d=document.createElement('span');d.textContent=memDate(m)+' \u00b7 '+memKind(m);
+  meta.appendChild(t);meta.appendChild(d);
+  var act=document.createElement('div');act.className='mact';
+  act.appendChild(mkBtn('View','view'));act.appendChild(mkBtn('Download','dl'));act.appendChild(mkBtn('Delete','del'));
+  a.appendChild(b);a.appendChild(meta);a.appendChild(act);return a;
+}
+async function renderMemories(){
+  await refreshMemCount();
+  var g=$('#memGrid');g.textContent='';
+  MEM.list.forEach(function(m){g.appendChild(memCard(m))});
+  $('#memEmpty').hidden=!(MEM.ok&&MEM.count===0);
+  $('#memOff').hidden=MEM.ok;
+  $('#memNew').hidden=!MEM.ok;
+  $('#memAllWrap').hidden=!(MEM.ok&&MEM.count>1);
+  $('#memAll').textContent='Delete all';
+}
+function openMemories(){show('memories');renderMemories()}
+function askDeleteCard(card){
+  var act=card.querySelector('.mact');act.textContent='';
+  var p=document.createElement('p');p.className='ask';p.textContent='Delete this strip for good?';
+  act.appendChild(p);act.appendChild(mkBtn('Yes, delete','yes','danger'));act.appendChild(mkBtn('Keep it','no'));
+  act.querySelector('button').focus();
+}
+function restoreCard(card){
+  var act=card.querySelector('.mact');act.textContent='';
+  act.appendChild(mkBtn('View','view'));act.appendChild(mkBtn('Download','dl'));act.appendChild(mkBtn('Delete','del'));
+}
+async function pngFromBlob(blob){
+  var u=URL.createObjectURL(blob);
+  try{
+    var im=await new Promise(function(res,rej){var i=new Image();i.onload=function(){res(i)};i.onerror=rej;i.src=u});
+    var c=mk(im.naturalWidth,im.naturalHeight);c.getContext('2d').drawImage(im,0,0);
+    return await toBlob(c,'image/png');
+  }finally{URL.revokeObjectURL(u)}
+}
+function memFileName(m){return 'lav-photobooth-'+new Date(m.created).toISOString().slice(0,10)+'.png'}
+async function memDownload(id){
+  var m=MEM.list.filter(function(x){return x.id===id})[0];if(!m)return 'manual';
+  var jpg=await Vault.blob(id);if(!jpg)return 'manual';
+  var png=await pngFromBlob(jpg);if(!png)return 'manual';
+  return saveFile(png,memFileName(m));
+}
+/* ---- viewer ---- */
+var vw={id:null,url:null,opener:null};
+async function openViewer(id,opener,hint){
+  var m=MEM.list.filter(function(x){return x.id===id})[0];if(!m)return;
+  var blob=await Vault.blob(id);if(!blob)return;
+  closeViewer(true);
+  vw.id=id;vw.opener=opener||null;vw.url=URL.createObjectURL(blob);
+  $('#vwImg').src=vw.url;
+  $('#vwTitle').textContent=m.cap||'Your strip';
+  $('#vwMeta').textContent=memDate(m)+' \u00b7 '+memKind(m)+' \u00b7 '+m.n+' frames'+(m.emailed?' \u00b7 emailed':'');
+  $('#vwHint').textContent=hint||'Download not starting? Press and hold the picture and choose Save image.';
+  $('#vwAsk').hidden=true;$('#vwDel').hidden=false;
+  $('#viewer').hidden=false;document.body.style.overflow='hidden';
+  $('#vwClose').focus();
+}
+function closeViewer(quiet){
+  if($('#viewer').hidden)return;
+  $('#viewer').hidden=true;document.body.style.overflow='';
+  if(vw.url){URL.revokeObjectURL(vw.url);vw.url=null}
+  $('#vwImg').removeAttribute('src');
+  if(!quiet&&vw.opener&&document.contains(vw.opener)){try{vw.opener.focus()}catch(e){}}
+  vw.id=null;
+}
+async function deleteMemory(id){
+  await Vault.del(id);
+  var card=document.querySelector('.mem[data-id="'+id+'"]');if(card)card.remove();
+  await renderMemories();
+  toast('Deleted.');
+}
+$('#memGrid').addEventListener('click',async function(e){
+  var btn=e.target.closest('[data-act]');if(!btn)return;
+  var card=btn.closest('.mem'),id=card.dataset.id,act=btn.dataset.act;
+  if(act==='view')openViewer(id,btn);
+  else if(act==='del')askDeleteCard(card);
+  else if(act==='no')restoreCard(card);
+  else if(act==='yes')deleteMemory(id);
+  else if(act==='dl'){
+    btn.disabled=true;var r;
+    try{r=await memDownload(id)}catch(err){r='manual'}
+    btn.disabled=false;
+    if(r==='manual')openViewer(id,btn,saveNote('manual'));
+    else if(r!=='cancelled')toast(isIOS()&&r==='download'?'Saved to Files > Downloads.':saveNote(r).split('. ')[0]+'.');
+  }
+});
+$('#vwClose').addEventListener('click',function(){closeViewer()});
+$('#viewer').addEventListener('click',function(e){if(e.target===$('#viewer'))closeViewer()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeViewer()});
+$('#vwDl').addEventListener('click',async function(){
+  var id=vw.id;if(!id)return;this.disabled=true;var r;
+  try{r=await memDownload(id)}catch(err){r='manual'}
+  this.disabled=false;
+  $('#vwHint').textContent=saveNote(r)||$('#vwHint').textContent;
+});
+$('#vwDel').addEventListener('click',function(){$('#vwDel').hidden=true;$('#vwAsk').hidden=false;$('#vwYes').focus()});
+$('#vwNo').addEventListener('click',function(){$('#vwAsk').hidden=true;$('#vwDel').hidden=false;$('#vwDel').focus()});
+$('#vwYes').addEventListener('click',async function(){var id=vw.id;closeViewer(true);if(id)await deleteMemory(id)});
+$('#memAll').addEventListener('click',async function(){
+  if(this.dataset.ask!=='1'){this.dataset.ask='1';this.textContent='Really delete all '+MEM.count+'? Tap again';
+    var b=this;setTimeout(function(){b.dataset.ask='';if(b.textContent.indexOf('Really')===0)b.textContent='Delete all'},5000);return}
+  this.dataset.ask='';await Vault.clear();await renderMemories();toast('All strips deleted.');
+});
+$('#memNew').addEventListener('click',function(){startApp()});
+$('#memEmptyGo').addEventListener('click',function(){startApp()});
+['#navMem','#heroMem','#footMem','#goMem'].forEach(function(s){$(s).addEventListener('click',openMemories)});
+refreshMemCount();
+
 var dlApi;
 async function initDownload(){
   if(INARTIFACT){
@@ -1488,16 +1842,16 @@ async function initDownload(){
     if(!dlApi)$('#dlMsg').textContent='In the real thing, the download button sits here in the email.';
   }else{$('#dl').hidden=false}
 }
-$('#dl').addEventListener('click',function(){
-  $('#finalStrip').toBlob(async function(blob){
-    if(INARTIFACT){
-      try{await dlApi.save({filename:'photo-strip.png',data:blob});$('#dlMsg').textContent='Saved.'}
-      catch(e){$('#dlMsg').textContent=(e&&e.code==='declined')?'Download cancelled.':'Couldn’t save from this view.'}
-    }else{
-      var u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='photo-strip.png';document.body.appendChild(a);a.click();a.remove();
-      setTimeout(function(){URL.revokeObjectURL(u)},4000);$('#dlMsg').textContent='Saved to your downloads.';
-    }
-  },'image/png');
+$('#dl').addEventListener('click',async function(){
+  var blob=await toBlob($('#finalStrip'),'image/png');
+  if(!blob){$('#dlMsg').textContent='Could not prepare the picture. Press and hold the picture above and choose Save image.';return}
+  if(INARTIFACT){
+    try{await dlApi.save({filename:'photo-strip.png',data:blob});$('#dlMsg').textContent='Saved.'}
+    catch(e){$('#dlMsg').textContent=(e&&e.code==='declined')?'Download cancelled.':'Couldn\u2019t save from this view.'}
+    return;
+  }
+  var r=await saveFile(blob,'lav-photobooth-strip.png');
+  $('#dlMsg').textContent=saveNote(r);
 });
 
 $('#invGo').addEventListener('click',function(){

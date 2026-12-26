@@ -11,6 +11,9 @@ This folder is a complete website. It has no build step and nothing to install: 
 | File | What it is |
 |---|---|
 | `index.html` | The whole website (design, camera, strips, everything) |
+| `config.js` | One line where you paste your email address (see EMAIL-SETUP.md) |
+| `EMAIL-SETUP.md` | Click-by-click guide to turn on real emails |
+| `email-setup/Code.gs` | The email-sending and usage-counting code you paste into Google Apps Script |
 | `favicon.svg` | The little icon in the browser tab |
 | `.nojekyll` | Tells GitHub to serve the files exactly as they are |
 | `start-preview-windows.bat` | Double-click to preview on Windows |
@@ -79,8 +82,8 @@ GitHub Pages can only host files. It cannot run a server. That decides what is r
 | Upload photos instead of using the camera | Works |
 | Apart, by link: invite page and finishing the strip | Works only **inside one browser** (open the link in a second tab). The photos are kept in that browser. A friend on a different phone or computer will see "We can't find that booth". |
 | Apart, live: waiting room | Screen works, but the other person is simulated with the demo button |
-| Email delivery | Simulated. The screen shows what would arrive. No real email is sent. |
-| Download button | Appears inside the simulated email and saves the PNG |
+| Email delivery | **Real once you follow `EMAIL-SETUP.md`** (sent from your Gmail, strip inside and attached). Until then it shows a sample email. |
+| Download | In real mode the strip is attached to the email. In sample mode a download button appears in the sample email. |
 
 To make the last four rows real across devices, a small server is needed (storage for the photos, a way to match two people, and an email service). `docs/live-mode-spec.md` describes exactly what that is and the order to build it. That is the natural next project after the site is online.
 
@@ -92,9 +95,27 @@ Photos never leave the visitor's browser in this version.
 
 The logo is a small pink "LAV ♥" tag followed by "photobooth". To change it, open `index.html` in any text editor (or the GitHub web editor, Ctrl+F) and search for `lavtag` (the pink tag), `LAV` and `Lavanya Chadha`. The credit line sits in the footer and at the bottom of the sample email.
 
+## Phones
+
+The site is built phone-first: every screen fits phone widths from 320px up, buttons are thumb-sized, and the shutter bar stays pinned to the bottom of the screen while you shoot. In landscape the camera moves left and the controls move right. It works on iPhone (Safari) and Android (Chrome). The camera only starts on the https address (your GitHub Pages link) or on localhost.
+
 ## 5. If something looks wrong
 
 - **Camera does not start:** use the https address (GitHub Pages) or `localhost` (preview scripts). Click the lock icon in the address bar and allow the camera.
 - **Fonts look different:** the site loads three Google fonts (DM Sans, Instrument Serif, Caveat). It needs internet the first time.
 - **Page shows an old version after an edit:** hard refresh (Ctrl+Shift+R, or Cmd+Shift+R on Mac).
 - **Blank page on GitHub:** check that `index.html` is in the top level of the repository, not inside a folder.
+
+## My strips (saved memories)
+
+Every strip a person makes is also kept in a **My strips** page, so they can look back, download it again, or delete one (or all) of them.
+
+- It is saved **inside the visitor's own browser** (IndexedDB). Nothing is uploaded, so there is nothing for you to set up and no cost.
+- It is **per device and per browser**. Strips made on a phone do not show up on a laptop.
+- If a visitor clears their browser data, or (iPhone Safari) doesn't open the site for about a week, saved strips can disappear. The page tells them this and suggests emailing the ones they love.
+- Visitors can switch saving off with "Keep a copy in My strips" on the last screen.
+- You, the site owner, cannot see anyone's strips. That is on purpose.
+
+## Downloads
+
+The download button now tries, in order: the phone's share sheet (iPhone "Save Image"), a normal file download, and finally a "press and hold the picture and choose Save image" fallback. That last one is what works inside Instagram, WhatsApp and Facebook in-app browsers, which block normal downloads.
